@@ -1,5 +1,4 @@
-Hi, My name is VIRAL PATEL
-===================================================================================================================================
+# Hi 👋, I'm Viral Patel
 
 ## Electronics & Embedded Software Engineer
 
@@ -61,11 +60,20 @@ A clean and scalable **ESP-IDF project template** designed to accelerate ESP32 d
 - 📡 Focus areas: ESP32, BLE, Automation
 - 🧩 Purpose: Rapid prototyping & maintainable firmware structure
 
+#### Pico SDK Docker Image
+A lightweight Docker image containing the Raspberry Pi Pico SDK and required toolchains, ideal for CI pipelines or local development without polluting the host system.
+
+- 🔗 Repository: https://github.com/viralpatel9/pico-docker
+- 🧰 Includes: Pico SDK, build tools, and dependencies
+- 🎯 Use case: Portable, reproducible embedded build environment
+
 ---
 
-<b>My GitHub Stats</b>
+### 📊 GitHub Stats
 
-<a href="http://www.github.com/viralpatel9"><img src="https://github-readme-streak-stats.herokuapp.com/?user=viralpatel9&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+<a href="https://www.github.com/viralpatel9">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=viralpatel9&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" />
+</a>
 
 ---
 
