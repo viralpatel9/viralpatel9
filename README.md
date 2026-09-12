@@ -6,7 +6,7 @@ I’m an Electronics Engineer who enjoys building embedded systems *before* read
 
 ### 📍 About Me
 
-- 🌍 Based in **Belfast, United Kingdom**
+- 🌍 Based in **Hatfield, United Kingdom**
 - ✉️ Reach me at **[viralp2121@gmail.com](mailto:viralp2121@gmail.com)**
 - 🧠 Currently learning what I *actually* do
 - 🤝 Open to collaborating on **embedded, BLE, and automation projects**
